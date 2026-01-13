@@ -1,0 +1,253 @@
+{
+  "name": "rhash",
+  "version": "1.4.6",
+  "build": "h5505292_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "rhash-1.4.6-h5505292_1.conda",
+  "md5": "029e812c8ae4e0d4cf6ff4f7d8dc9366",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/rhash-1.4.6-h5505292_1.conda",
+  "sha256": "f4957c05f4fbcd99577de8838ca4b5b1ae4b400a44be647a0159c14f85b9bfc0",
+  "depends": [
+    "__osx >=11.0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1748645057000,
+  "size": 185448,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/homebrew/Caskroom/miniforge/base/pkgs/rhash-1.4.6-h5505292_1.conda",
+  "extracted_package_dir": "/opt/homebrew/Caskroom/miniforge/base/pkgs/rhash-1.4.6-h5505292_1",
+  "files": [
+    "bin/ed2k-link",
+    "bin/edonr256-hash",
+    "bin/edonr512-hash",
+    "bin/gost12-256-hash",
+    "bin/gost12-512-hash",
+    "bin/has160-hash",
+    "bin/magnet-link",
+    "bin/rhash",
+    "bin/sfv-hash",
+    "bin/tiger-hash",
+    "bin/tth-hash",
+    "bin/whirlpool-hash",
+    "etc/rhashrc",
+    "include/rhash.h",
+    "include/rhash_torrent.h",
+    "lib/librhash.1.4.6.dylib",
+    "lib/librhash.1.dylib",
+    "lib/librhash.dylib",
+    "share/man/man1/ed2k-link.1",
+    "share/man/man1/edonr256-hash.1",
+    "share/man/man1/edonr512-hash.1",
+    "share/man/man1/gost12-256-hash.1",
+    "share/man/man1/gost12-512-hash.1",
+    "share/man/man1/has160-hash.1",
+    "share/man/man1/magnet-link.1",
+    "share/man/man1/rhash.1",
+    "share/man/man1/sfv-hash.1",
+    "share/man/man1/tiger-hash.1",
+    "share/man/man1/tth-hash.1",
+    "share/man/man1/whirlpool-hash.1"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/ed2k-link",
+        "path_type": "softlink",
+        "sha256": "1de525f1d8183d0fd6b3245c57f916718a81339b0b25be4697f8687ccf44d403",
+        "size_in_bytes": 131984
+      },
+      {
+        "_path": "bin/edonr256-hash",
+        "path_type": "softlink",
+        "sha256": "1de525f1d8183d0fd6b3245c57f916718a81339b0b25be4697f8687ccf44d403",
+        "size_in_bytes": 131984
+      },
+      {
+        "_path": "bin/edonr512-hash",
+        "path_type": "softlink",
+        "sha256": "1de525f1d8183d0fd6b3245c57f916718a81339b0b25be4697f8687ccf44d403",
+        "size_in_bytes": 131984
+      },
+      {
+        "_path": "bin/gost12-256-hash",
+        "path_type": "softlink",
+        "sha256": "1de525f1d8183d0fd6b3245c57f916718a81339b0b25be4697f8687ccf44d403",
+        "size_in_bytes": 131984
+      },
+      {
+        "_path": "bin/gost12-512-hash",
+        "path_type": "softlink",
+        "sha256": "1de525f1d8183d0fd6b3245c57f916718a81339b0b25be4697f8687ccf44d403",
+        "size_in_bytes": 131984
+      },
+      {
+        "_path": "bin/has160-hash",
+        "path_type": "softlink",
+        "sha256": "1de525f1d8183d0fd6b3245c57f916718a81339b0b25be4697f8687ccf44d403",
+        "size_in_bytes": 131984
+      },
+      {
+        "_path": "bin/magnet-link",
+        "path_type": "softlink",
+        "sha256": "1de525f1d8183d0fd6b3245c57f916718a81339b0b25be4697f8687ccf44d403",
+        "size_in_bytes": 131984
+      },
+      {
+        "_path": "bin/rhash",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/rhash_1748644859193/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "1de525f1d8183d0fd6b3245c57f916718a81339b0b25be4697f8687ccf44d403",
+        "size_in_bytes": 131984,
+        "sha256_in_prefix": "80b17ef19abbac0caaeec104d047858a5c1f30fc4e53d107f53f9d2a806772a5"
+      },
+      {
+        "_path": "bin/sfv-hash",
+        "path_type": "softlink",
+        "sha256": "1de525f1d8183d0fd6b3245c57f916718a81339b0b25be4697f8687ccf44d403",
+        "size_in_bytes": 131984
+      },
+      {
+        "_path": "bin/tiger-hash",
+        "path_type": "softlink",
+        "sha256": "1de525f1d8183d0fd6b3245c57f916718a81339b0b25be4697f8687ccf44d403",
+        "size_in_bytes": 131984
+      },
+      {
+        "_path": "bin/tth-hash",
+        "path_type": "softlink",
+        "sha256": "1de525f1d8183d0fd6b3245c57f916718a81339b0b25be4697f8687ccf44d403",
+        "size_in_bytes": 131984
+      },
+      {
+        "_path": "bin/whirlpool-hash",
+        "path_type": "softlink",
+        "sha256": "1de525f1d8183d0fd6b3245c57f916718a81339b0b25be4697f8687ccf44d403",
+        "size_in_bytes": 131984
+      },
+      {
+        "_path": "etc/rhashrc",
+        "path_type": "hardlink",
+        "sha256": "8f1f9acb492a6b7a454baa107d6aff21d92a6f5303be2cc4445602bec55295b3",
+        "size_in_bytes": 523,
+        "sha256_in_prefix": "8f1f9acb492a6b7a454baa107d6aff21d92a6f5303be2cc4445602bec55295b3"
+      },
+      {
+        "_path": "include/rhash.h",
+        "path_type": "hardlink",
+        "sha256": "d936597e3867ffc0ad71bc205936fd08cbcb9ed9436549f804a74256304aad33",
+        "size_in_bytes": 22577,
+        "sha256_in_prefix": "d936597e3867ffc0ad71bc205936fd08cbcb9ed9436549f804a74256304aad33"
+      },
+      {
+        "_path": "include/rhash_torrent.h",
+        "path_type": "hardlink",
+        "sha256": "9eee78aeb3058cfc72344d04f7098fa7d85082d480ea331e7cb7ef94d972f058",
+        "size_in_bytes": 3072,
+        "sha256_in_prefix": "9eee78aeb3058cfc72344d04f7098fa7d85082d480ea331e7cb7ef94d972f058"
+      },
+      {
+        "_path": "lib/librhash.1.4.6.dylib",
+        "path_type": "hardlink",
+        "sha256": "5efa2610607ef856bc4d7a7a83724cb068fd956e240ff0e10f9dddcbad93c9f6",
+        "size_in_bytes": 246720,
+        "sha256_in_prefix": "5efa2610607ef856bc4d7a7a83724cb068fd956e240ff0e10f9dddcbad93c9f6"
+      },
+      {
+        "_path": "lib/librhash.1.dylib",
+        "path_type": "softlink",
+        "sha256": "5efa2610607ef856bc4d7a7a83724cb068fd956e240ff0e10f9dddcbad93c9f6",
+        "size_in_bytes": 246720
+      },
+      {
+        "_path": "lib/librhash.dylib",
+        "path_type": "softlink",
+        "sha256": "5efa2610607ef856bc4d7a7a83724cb068fd956e240ff0e10f9dddcbad93c9f6",
+        "size_in_bytes": 246720
+      },
+      {
+        "_path": "share/man/man1/ed2k-link.1",
+        "path_type": "softlink",
+        "sha256": "8d4b5fd43eb932dda66e7904df7fffd35e7f0f9e6860f379ebeb6a0a848781c9",
+        "size_in_bytes": 13800
+      },
+      {
+        "_path": "share/man/man1/edonr256-hash.1",
+        "path_type": "softlink",
+        "sha256": "8d4b5fd43eb932dda66e7904df7fffd35e7f0f9e6860f379ebeb6a0a848781c9",
+        "size_in_bytes": 13800
+      },
+      {
+        "_path": "share/man/man1/edonr512-hash.1",
+        "path_type": "softlink",
+        "sha256": "8d4b5fd43eb932dda66e7904df7fffd35e7f0f9e6860f379ebeb6a0a848781c9",
+        "size_in_bytes": 13800
+      },
+      {
+        "_path": "share/man/man1/gost12-256-hash.1",
+        "path_type": "softlink",
+        "sha256": "8d4b5fd43eb932dda66e7904df7fffd35e7f0f9e6860f379ebeb6a0a848781c9",
+        "size_in_bytes": 13800
+      },
+      {
+        "_path": "share/man/man1/gost12-512-hash.1",
+        "path_type": "softlink",
+        "sha256": "8d4b5fd43eb932dda66e7904df7fffd35e7f0f9e6860f379ebeb6a0a848781c9",
+        "size_in_bytes": 13800
+      },
+      {
+        "_path": "share/man/man1/has160-hash.1",
+        "path_type": "softlink",
+        "sha256": "8d4b5fd43eb932dda66e7904df7fffd35e7f0f9e6860f379ebeb6a0a848781c9",
+        "size_in_bytes": 13800
+      },
+      {
+        "_path": "share/man/man1/magnet-link.1",
+        "path_type": "softlink",
+        "sha256": "8d4b5fd43eb932dda66e7904df7fffd35e7f0f9e6860f379ebeb6a0a848781c9",
+        "size_in_bytes": 13800
+      },
+      {
+        "_path": "share/man/man1/rhash.1",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/rhash_1748644859193/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "8d4b5fd43eb932dda66e7904df7fffd35e7f0f9e6860f379ebeb6a0a848781c9",
+        "size_in_bytes": 13800,
+        "sha256_in_prefix": "12c4e6ce1a84a280ac221e9738109b89085da2ee601b00c737482d9ae1b508cd"
+      },
+      {
+        "_path": "share/man/man1/sfv-hash.1",
+        "path_type": "softlink",
+        "sha256": "8d4b5fd43eb932dda66e7904df7fffd35e7f0f9e6860f379ebeb6a0a848781c9",
+        "size_in_bytes": 13800
+      },
+      {
+        "_path": "share/man/man1/tiger-hash.1",
+        "path_type": "softlink",
+        "sha256": "8d4b5fd43eb932dda66e7904df7fffd35e7f0f9e6860f379ebeb6a0a848781c9",
+        "size_in_bytes": 13800
+      },
+      {
+        "_path": "share/man/man1/tth-hash.1",
+        "path_type": "softlink",
+        "sha256": "8d4b5fd43eb932dda66e7904df7fffd35e7f0f9e6860f379ebeb6a0a848781c9",
+        "size_in_bytes": 13800
+      },
+      {
+        "_path": "share/man/man1/whirlpool-hash.1",
+        "path_type": "softlink",
+        "sha256": "8d4b5fd43eb932dda66e7904df7fffd35e7f0f9e6860f379ebeb6a0a848781c9",
+        "size_in_bytes": 13800
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/homebrew/Caskroom/miniforge/base/pkgs/rhash-1.4.6-h5505292_1",
+    "type": 1
+  }
+}

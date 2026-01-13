@@ -1,0 +1,94 @@
+{
+  "name": "pkg-config",
+  "version": "0.29.2",
+  "build": "hde07d2e_1009",
+  "build_number": 1009,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "pkg-config-0.29.2-hde07d2e_1009.conda",
+  "md5": "b4f41e19a8c20184eec3aaf0f0953293",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/pkg-config-0.29.2-hde07d2e_1009.conda",
+  "sha256": "d82f4655b2d67fe12eefe1a3eea4cd27d33fa41dbc5e9aeab5fd6d3d2c26f18a",
+  "depends": [
+    "__osx >=11.0",
+    "libglib >=2.80.3,<3.0a0",
+    "libiconv >=1.17,<2.0a0"
+  ],
+  "constrains": [],
+  "license": "GPL-2.0-or-later",
+  "timestamp": 1720806128000,
+  "size": 49724,
+  "requested_spec": "pkg-config",
+  "package_tarball_full_path": "/opt/homebrew/Caskroom/miniforge/base/pkgs/pkg-config-0.29.2-hde07d2e_1009.conda",
+  "extracted_package_dir": "/opt/homebrew/Caskroom/miniforge/base/pkgs/pkg-config-0.29.2-hde07d2e_1009",
+  "files": [
+    "bin/aarch64-apple-darwin20.0.0-pkg-config",
+    "bin/arm64-apple-darwin20.0.0-pkg-config",
+    "bin/pkg-config",
+    "bin/pkg-config.bin",
+    "share/aclocal/pkg.m4",
+    "share/doc/pkg-config/pkg-config-guide.html",
+    "share/man/man1/pkg-config.1"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/aarch64-apple-darwin20.0.0-pkg-config",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/pkg-config_1720805832648/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehol",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "940f22baf6a95596120d2bb83f995fc4cb694bfd9fb0d84089e2681acead7ff0",
+        "size_in_bytes": 93456,
+        "sha256_in_prefix": "386b1945e926ac18dca75be301224902e75f97d1bb7181b87a2ed2e061840d88"
+      },
+      {
+        "_path": "bin/arm64-apple-darwin20.0.0-pkg-config",
+        "path_type": "softlink",
+        "sha256": "7590aa30f53362ced6ba582bd8b34cfe3fca67e0f84fb6b01a0542d3c1bc4e03",
+        "size_in_bytes": 4100
+      },
+      {
+        "_path": "bin/pkg-config",
+        "path_type": "hardlink",
+        "sha256": "7590aa30f53362ced6ba582bd8b34cfe3fca67e0f84fb6b01a0542d3c1bc4e03",
+        "size_in_bytes": 4100,
+        "sha256_in_prefix": "7590aa30f53362ced6ba582bd8b34cfe3fca67e0f84fb6b01a0542d3c1bc4e03"
+      },
+      {
+        "_path": "bin/pkg-config.bin",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/pkg-config_1720805832648/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehol",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "8a4c664ca74a95c6b3500acbc2b25d5256522b6fca793dab1d418dc0ee0647ef",
+        "size_in_bytes": 93424,
+        "sha256_in_prefix": "cef732eab2bc9e1058fd8daf13cc9346b33cdd01d29c55dffdcaf670c85e097b"
+      },
+      {
+        "_path": "share/aclocal/pkg.m4",
+        "path_type": "hardlink",
+        "sha256": "140b9a7bc1fa8730b62e74f8413af2bd15b53969a084fc4a041ba70b11e352f3",
+        "size_in_bytes": 10247,
+        "sha256_in_prefix": "140b9a7bc1fa8730b62e74f8413af2bd15b53969a084fc4a041ba70b11e352f3"
+      },
+      {
+        "_path": "share/doc/pkg-config/pkg-config-guide.html",
+        "path_type": "hardlink",
+        "sha256": "abec943644a7c87d15bae2f5d5763488a592183ff35319732d44892a42a167c1",
+        "size_in_bytes": 17832,
+        "sha256_in_prefix": "abec943644a7c87d15bae2f5d5763488a592183ff35319732d44892a42a167c1"
+      },
+      {
+        "_path": "share/man/man1/pkg-config.1",
+        "path_type": "hardlink",
+        "sha256": "3591588e106c870d35f9da41bec0528a7e6577c45a97bb08766a33f1638a49f9",
+        "size_in_bytes": 23611,
+        "sha256_in_prefix": "3591588e106c870d35f9da41bec0528a7e6577c45a97bb08766a33f1638a49f9"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/homebrew/Caskroom/miniforge/base/pkgs/pkg-config-0.29.2-hde07d2e_1009",
+    "type": 1
+  }
+}

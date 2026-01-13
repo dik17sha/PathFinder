@@ -1,0 +1,42 @@
+{
+  "name": "ninja",
+  "version": "1.13.2",
+  "build": "h49c215f_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "ninja-1.13.2-h49c215f_0.conda",
+  "md5": "175809cc57b2c67f27a0f238bd7f069d",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/ninja-1.13.2-h49c215f_0.conda",
+  "sha256": "18d33c17b28d4771fc0b91b7b963c9ce31aca0a9af7dc8e9ee7c974bb207192c",
+  "depends": [
+    "__osx >=11.0",
+    "libcxx >=19"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1763688228000,
+  "size": 164450,
+  "requested_spec": "ninja",
+  "package_tarball_full_path": "/opt/homebrew/Caskroom/miniforge/base/pkgs/ninja-1.13.2-h49c215f_0.conda",
+  "extracted_package_dir": "/opt/homebrew/Caskroom/miniforge/base/pkgs/ninja-1.13.2-h49c215f_0",
+  "files": [
+    "bin/ninja"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/ninja",
+        "path_type": "hardlink",
+        "sha256": "a255887f34142041de8f9159b8bf57f221d656d79fe6a2177ffdda4a1577c8b5",
+        "size_in_bytes": 390432,
+        "sha256_in_prefix": "a255887f34142041de8f9159b8bf57f221d656d79fe6a2177ffdda4a1577c8b5"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/homebrew/Caskroom/miniforge/base/pkgs/ninja-1.13.2-h49c215f_0",
+    "type": 1
+  }
+}

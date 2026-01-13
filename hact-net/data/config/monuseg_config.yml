@@ -1,0 +1,27 @@
+# monuseg_config.yml
+num_classes: 2
+class_names: ['benign', 'cancer']
+model_type: 'HACT'
+
+cg_gnn_params:
+  input_dim: 4
+  hidden_dim: 64
+  output_dim: 64
+  num_layers: 3
+  dropout: 0.2
+  readout_op: 'none'
+  layer_type: 'gin_layer'
+
+tg_gnn_params:
+  input_dim: 4
+  hidden_dim: 64
+  output_dim: 64
+  num_layers: 3
+  dropout: 0.2
+  readout_op: 'none'
+  layer_type: 'gin_layer'
+
+classification_params:
+  hidden_dim: 64
+  num_layers: 2
+  dropout: 0.2
